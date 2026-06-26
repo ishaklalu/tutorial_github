@@ -1,2 +1,3 @@
-# Hallo ini adalah baris pertama
+# Ini adalah tutorial Github
+# Bagi member platinum
 
